@@ -3,9 +3,9 @@
 ## Prerequisites:
 * Must be an advertiser with Huokan Boosting Community (https://discord.gg/huokan)
 
+***
 
-
-### First Establish the key type:
+### Step 1: Establish the key type:
 * Base
 * Armor Stack
 * Key
@@ -17,9 +17,11 @@
 
 This step is important, as it dictates the price to the discord bot.
 
-### Select the Keystone Level (10-20) to represent the level of the dungeon completed.
+### Step 2: Select the Keystone Level (10-20) to represent the level of the dungeon completed.
 
-### If a discount was Given - type the value into the field where the following applys
+### Step 3: Fill in the discount field.
+If a discount was Given - type the value into the field where the following applys
+* 0 = No discount given
 * 1 = A 1000g discount
 * 10 = A 10,000g discount
 * 100 = A 100,000g discount
