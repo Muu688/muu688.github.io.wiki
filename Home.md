@@ -3,7 +3,9 @@
 ## Prerequisites:
 * Must be an advertiser with Huokan Boosting Community (https://discord.gg/huokan)
 
-First Establish the key type:
+
+
+### First Establish the key type:
 * Base
 * Armor Stack
 * Key
